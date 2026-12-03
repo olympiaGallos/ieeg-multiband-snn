@@ -1,0 +1,23 @@
+metric,ablation,ablation_label,n_patients,mean_effect,median_effect,p_value_raw,p_value_holm,significant_holm_0_05,significance_label
+F1 gain versus wideband,full,Full MB,5,0.11543765507812183,0.06641366427480715,0.0625,0.5625,False,ns
+F1 gain versus wideband,low_frequency,"Low
+($\delta$–$\beta$)",5,0.15025956709411856,0.14516723398523984,0.0625,0.5625,False,ns
+F1 gain versus wideband,high_frequency,"High
+($\gamma$–H$\gamma$)",5,0.001617631135341313,0.0004502631377939492,1.0,1.0,False,ns
+F1 gain versus wideband,without_delta,$-\delta$,5,0.1272549176068253,0.1073168820083367,0.0625,0.5625,False,ns
+F1 gain versus wideband,without_theta,$-\theta$,5,0.09834234822977098,0.04616215762181309,0.125,0.5625,False,ns
+F1 gain versus wideband,without_alpha,$-\alpha$,5,0.09656677122293375,0.06709330861004639,0.0625,0.5625,False,ns
+F1 gain versus wideband,without_beta,$-\beta$,5,0.09507660555448892,0.055490040961424236,0.125,0.5625,False,ns
+F1 gain versus wideband,without_gamma,$-\gamma$,5,0.1229573613504918,0.08205759738716424,0.0625,0.5625,False,ns
+F1 gain versus wideband,without_high_gamma,$-\mathrm{H}\gamma$,5,0.1399200633964369,0.12735359462440132,0.0625,0.5625,False,ns
+Delay reduction versus wideband,full,Full MB,5,2.955,3.4,0.125,1.0,False,ns
+Delay reduction versus wideband,low_frequency,"Low
+($\delta$–$\beta$)",5,2.8075,4.8,0.3125,1.0,False,ns
+Delay reduction versus wideband,high_frequency,"High
+($\gamma$–H$\gamma$)",5,-3.8246428571428575,-4.0875,0.4375,1.0,False,ns
+Delay reduction versus wideband,without_delta,$-\delta$,5,1.0665000000000002,2.5500000000000003,0.625,1.0,False,ns
+Delay reduction versus wideband,without_theta,$-\theta$,5,3.646,4.4799999999999995,0.0625,0.5625,False,ns
+Delay reduction versus wideband,without_alpha,$-\alpha$,5,3.0636111111111113,2.85,0.125,1.0,False,ns
+Delay reduction versus wideband,without_beta,$-\beta$,5,3.1410000000000005,3.3299999999999996,0.125,1.0,False,ns
+Delay reduction versus wideband,without_gamma,$-\gamma$,5,3.375500000000001,3.950000000000002,0.125,1.0,False,ns
+Delay reduction versus wideband,without_high_gamma,$-\mathrm{H}\gamma$,5,2.8745000000000003,2.45,0.125,1.0,False,ns

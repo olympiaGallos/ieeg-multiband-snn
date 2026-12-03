@@ -1,0 +1,108 @@
+{
+  "selection_mode": "fixed_tau_a_priori",
+  "fixed_tau_syn_mem": [
+    0.3,
+    0.2
+  ],
+  "selection_metric": "mean recording-level F1",
+  "fallback_aggregation": "recording mean within donor, equal donor weighting",
+  "tie_break": "smaller tau_syn, then smaller tau_mem",
+  "training": "independent zero-state windows",
+  "inference": "continuous states, trailing output-spike rate",
+  "batchnorm": "training only; folded into fc1 for inference",
+  "latency_reference": "window endpoint; (first_hit_endpoint + 1 - onset)*DT",
+  "patients": [
+    "ID09"
+  ],
+  "recordings": {
+    "ID09": [
+      "ID09_Sz1_mode-bio_spikes.pt",
+      "ID09_Sz2_mode-bio_spikes.pt",
+      "ID09_Sz3_mode-bio_spikes.pt",
+      "ID09_Sz4_mode-bio_spikes.pt",
+      "ID09_Sz5_mode-bio_spikes.pt",
+      "ID09_Sz6_mode-bio_spikes.pt",
+      "ID09_Sz7_mode-bio_spikes.pt",
+      "ID09_Sz8_mode-bio_spikes.pt",
+      "ID09_Sz9_mode-bio_spikes.pt"
+    ]
+  },
+  "spike_dir": "Experiment-Spectral-LIF_numpy_causal",
+  "dt": 0.1,
+  "window": 30,
+  "threshold": 1.0,
+  "grid_tau_syn_tau_mem": [
+    [
+      0.05,
+      0.05
+    ],
+    [
+      0.05,
+      0.1
+    ],
+    [
+      0.05,
+      0.2
+    ],
+    [
+      0.05,
+      0.3
+    ],
+    [
+      0.1,
+      0.05
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.1,
+      0.2
+    ],
+    [
+      0.1,
+      0.3
+    ],
+    [
+      0.2,
+      0.05
+    ],
+    [
+      0.2,
+      0.1
+    ],
+    [
+      0.2,
+      0.2
+    ],
+    [
+      0.2,
+      0.3
+    ],
+    [
+      0.3,
+      0.05
+    ],
+    [
+      0.3,
+      0.1
+    ],
+    [
+      0.3,
+      0.2
+    ],
+    [
+      0.3,
+      0.3
+    ]
+  ],
+  "select_epochs": 10,
+  "final_epochs": 60,
+  "batch": 256,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "torch_version": "2.11.0",
+  "snntorch_version": "0.9.4"
+}

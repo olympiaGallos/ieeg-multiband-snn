@@ -1,0 +1,3 @@
+mean_difference,p_raw,n_nonzero,ties,encoding,mean_relative_F1_change_percent,median_relative_F1_change_percent,p_holm_two_quantization
+-0.0371866055564852,0.0155029296875,16,False,Multiband,-5.95647481010171,-2.9031809150704966,0.031005859375
+-0.030126903921333072,0.083251953125,16,False,Wideband,-4.910805866937848,-2.322678861115385,0.083251953125

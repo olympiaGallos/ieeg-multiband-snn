@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+statsmodels
+tqdm
+torch==2.11.0
+snntorch==0.9.4
+brian2
+jupyterlab
+ipykernel

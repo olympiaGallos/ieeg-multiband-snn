@@ -1,0 +1,15 @@
+{
+  "patient": "ID16",
+  "encoding": "causal bio-multiband",
+  "outer_fold": 0,
+  "test_recording": "ID16_Sz1_mode-bio",
+  "tau_syn_s": 0.3,
+  "tau_mem_s": 0.2,
+  "fold_f1": 0.9189526184538653,
+  "fold_accuracy": 0.9703264094955489,
+  "fold_sensitivity": 0.9098765432098765,
+  "fold_specificity": 0.9840380845701484,
+  "fold_precision": 0.9282115869017632,
+  "first_event_latency_s": 0.1,
+  "source_archive": "hybrid_nested_tau_streaming_results_causal/bio_ID16_tau0.3-0.2/outer_test_results.csv"
+}

@@ -1,0 +1,36 @@
+# Human EEG and derived tensors: keep local unless redistribution is explicitly approved.
+data/raw/
+data/processed/
+data/spike_tensors/
+*.edf
+*.mat
+*.bdf
+*.fif
+*.set
+*.vhdr
+*.eeg
+*.npy
+*_spikes.pt
+*_labels.pt
+
+# Training artifacts and generated outputs
+*.pt
+*.pth
+*.ckpt
+*.npz
+results/**
+!results/README.md
+analysis/**/results/**
+!analysis/**/results/README.md
+
+# Python/editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Curated, paired paper-run model examples are intentionally versioned.
+!trained_models/
+!trained_models/examples/
+!trained_models/examples/**/*.pt
+!trained_models/examples/ID16/ID16_outer-0_predictions.npz
